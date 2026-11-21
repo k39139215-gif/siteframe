@@ -1,3 +1,3 @@
 # Siteframe Sprint Log
 
-- Checkpoint 12: layout compression and style-table verification pass.
+- Checkpoint 13: layout compression and style-table verification pass.
